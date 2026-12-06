@@ -1,8 +1,8 @@
 // GENERATED slim snapshot of the MatterCatalog product list, for offline
 // model-name autocomplete. Regenerate with `node scripts/fetch-catalog.mjs`.
-// Source: https://mattercatalog.com/api/products.json · updated 2026-12-03 · 4966 products.
+// Source: https://mattercatalog.com/api/products.json · updated 2026-12-06 · 4983 products.
 // Each row is [title, brand, category]; images are intentionally excluded.
-export const CATALOG_UPDATED = "2026-12-03";
+export const CATALOG_UPDATED = "2026-12-06";
 export const CATALOG = [
   ["10A Wi-Fi Switch for Household Appliances","","Switches"],
   ["16a Eu Wireless Wifi Smart Home Plug Mini Socket","","Plugs"],
@@ -1824,6 +1824,7 @@ export const CATALOG = [
   ["ITIUS E27 RGB+CCT","ITIUS GmbH","Lighting"],
   ["ITIUS Lights","ITIUS","Lighting"],
   ["j5create JSPAC4430 Matter Smart Plug Power Strip","j5create","Plugs"],
+  ["Jasco Matter device (certificate CSA2661YMAT57254)","Jasco Products Company LLC","Other"],
   ["Jasco ProSeries 1-Outlet Tether Plug-In (81910)","Jasco Products Company LLC","Plugs"],
   ["JascoPro CCT Candelabra Bulb","Jasco","Lighting"],
   ["JascoPro RGBWW B10 Bulb","Enbrighten","Lighting"],
@@ -2447,6 +2448,7 @@ export const CATALOG = [
   ["Longan.link Magical.Homes Plug-in Window Cover","Longan.link","Blinds"],
   ["Longan.link Magical.Homes Window Cover","Longan.link","Blinds"],
   ["Lorex Network Video Recorder","Lorex","Other"],
+  ["Louver-Lite Matter device (certificate CSA26620MAT57256)","Louver-Lite Limited","Other"],
   ["Lowe's 1’x4’ Smart Panel- Full color (Ox16640x0300)","Lowe's","Lighting"],
   ["Lowe's 17’’ Smart Flush Mount - Full Color (Ox16640x0600)","Lowe's","Lighting"],
   ["Lowe's A19 Bulb – Full color (Ox16640x0002)","Lowe's","Lighting"],
@@ -3590,6 +3592,7 @@ export const CATALOG = [
   ["SAMPO Tunable Light","DongGuan SAMPO Electronics Co., Ltd.","Lighting"],
   ["Samraj smart bulb (MALLI01CA60)","Samraj","Lighting"],
   ["Samsung AI Home KIT","Samsung","Other"],
+  ["Samsung Presence Sensor (IC60001-PSC01)","Samsung","Sensors"],
   ["Sandstrom Wi-Fi Smart Plug","Sandstrom","Plugs"],
   ["Sandstrom Wi-Fi Smart Plug (2433D10000028)","Sandstrom","Plugs"],
   ["SASWELL Smart Plug","SASWELL","Plugs"],
@@ -4179,6 +4182,7 @@ export const CATALOG = [
   ["Telink TLSR9218","Telink Micro","Switches"],
   ["Texas Instruments CC2674 On/Off Light","Texas Instruments","Lighting"],
   ["Texas Instruments LP_CC2652R7","Texas Instruments","Locks"],
+  ["The Shadery Matter device (certificate CSA2661JMAT57239)","The Shadery, Inc.","Other"],
   ["Theta 1CH Smart Switch (SW-1CH-V01)","Theta Tech Pty Ltd","Switches"],
   ["Theta 2CH Smart Switch (SW-2CH-V01)","Theta Tech Pty Ltd","Switches"],
   ["Theta 3CH Smart Switch (SW-3CH-V01)","Theta Tech Pty Ltd","Switches"],
@@ -4302,6 +4306,19 @@ export const CATALOG = [
   ["Tuya Matter device (certificate CSA265X5MAT57081)","Tuya","Other"],
   ["Tuya Matter device (certificate CSA265X6MAT57082)","Tuya","Other"],
   ["Tuya Matter device (certificate CSA265X7MAT57083)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2661LMAT57241)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2661MMAT57242)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2661NMAT57243)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2661OMAT57244)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2661PMAT57245)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2661QMAT57246)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2661RMAT57247)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2661SMAT57248)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2661TMAT57249)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2661UMAT57250)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2661VMAT57251)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2661WMAT57252)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2661XMAT57253)","Tuya","Other"],
   ["Tuya Matter Temperature and Humidity Sensor","Tuya","Sensors"],
   ["Tuya Matter Wi-Fi Smart Thermostat for Floor Heating and Boiler Control","Tuya","Thermostats"],
   ["Tuya matter_thread_5wayslight","Tuya","Lighting"],
