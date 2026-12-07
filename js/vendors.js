@@ -2,7 +2,7 @@
 // GENERATED bundled snapshot of the CSA Distributed Compliance Ledger vendor
 // registry (https://on.dcl.csa-iot.org/dcl/vendorinfo/vendors), so lookups work fully offline.
 // Regenerate with `node scripts/fetch-vendors.mjs`.
-// 2026-11-30 · 904 vendors.
+// 2026-12-07 · 913 vendors.
 const VENDORS = {
   1: "Panasonic",
   2: "Sony",
@@ -503,6 +503,7 @@ const VENDORS = {
   5484: "Motionblinds",
   5485: "SHENZHEN POWEROAK NEWENER CO., LTD",
   5486: "BrizLabs",
+  5487: "Blaze Automation Pvt Ltd",
   5488: "TridentIoT",
   5489: "Eurotronic Technology GmbH",
   5490: "Babai",
@@ -905,6 +906,14 @@ const VENDORS = {
   5897: "Shenzhen Comnect Smarthome Co., Ltd.",
   5898: "Lumi United Technology Co., Ltd.",
   5899: "AM Conservation Group, Inc.",
+  5900: "Electrical Code Academy, Inc.",
+  5901: "Acoustmax International Limited",
+  5902: "Span.IO, Inc.",
+  5903: "GD Technology Co., Ltd.",
+  5904: "SAF Tehnika A/S",
+  5905: "Hangzhou MVAVA Technology Co., Ltd.",
+  5906: "SUMI Technology Co., Ltd.",
+  5907: "Schuss Home Electronic GmbH",
   6548: "Gewiss S.p.A.",
   10132: "Climax Technology Co., Ltd.",
   24582: "Google LLC",
