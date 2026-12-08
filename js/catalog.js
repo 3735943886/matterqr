@@ -1,8 +1,8 @@
 // GENERATED slim snapshot of the MatterCatalog product list, for offline
 // model-name autocomplete. Regenerate with `node scripts/fetch-catalog.mjs`.
-// Source: https://mattercatalog.com/api/products.json · updated 2026-12-06 · 4983 products.
+// Source: https://mattercatalog.com/api/products.json · updated 2026-12-07 · 4984 products.
 // Each row is [title, brand, category]; images are intentionally excluded.
-export const CATALOG_UPDATED = "2026-12-06";
+export const CATALOG_UPDATED = "2026-12-07";
 export const CATALOG = [
   ["10A Wi-Fi Switch for Household Appliances","","Switches"],
   ["16a Eu Wireless Wifi Smart Home Plug Mini Socket","","Plugs"],
@@ -4871,6 +4871,7 @@ export const CATALOG = [
   ["Yeelight Smart Lamp (YP-0878)","Yeelight","Lighting"],
   ["Yeelight Smart LED Strip Lights","Yeelight","Lighting"],
   ["Yeelight Smart Switch","Yeelight","Remotes & Buttons"],
+  ["YKK AP Smart Home Hub(Door) (BS-MJC-D02)","YKK AP Inc.","Locks"],
   ["Yooksmart Smart WindowCovering Series","Yooksmart","Blinds"],
   ["Yoolax Motorized Matter Roller Shades","Yoolax","Blinds"],
   ["Yoolax Motorized Zebra Blinds with Motor","Yoolax","Blinds"],
