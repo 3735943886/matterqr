@@ -1,8 +1,8 @@
 // GENERATED slim snapshot of the MatterCatalog product list, for offline
 // model-name autocomplete. Regenerate with `node scripts/fetch-catalog.mjs`.
-// Source: https://mattercatalog.com/api/products.json · updated 2026-12-07 · 4984 products.
+// Source: https://mattercatalog.com/api/products.json · updated 2026-12-08 · 4988 products.
 // Each row is [title, brand, category]; images are intentionally excluded.
-export const CATALOG_UPDATED = "2026-12-07";
+export const CATALOG_UPDATED = "2026-12-08";
 export const CATALOG = [
   ["10A Wi-Fi Switch for Household Appliances","","Switches"],
   ["16a Eu Wireless Wifi Smart Home Plug Mini Socket","","Plugs"],
@@ -984,6 +984,7 @@ export const CATALOG = [
   ["EIGHTREE Smart Plug with Energy Monitoring, Mini WiFi Plug","EIGHTREE","Plugs"],
   ["EIGHTREE Smart Plug, Homekit Supported","EIGHTREE","Plugs"],
   ["Electric Motorized Solid Wood Blinds, Zigbee/Wi-Fi","Tuya","Blinds"],
+  ["Electrical Code Academy Matter device (certificate CSA26622MAT57258)","Electrical Code Academy, Inc.","Other"],
   ["ELEGRP MP10 Mini Smart Plug, 15A/1800W, 2.4 GHz Wi-Fi","ELEGRP","Plugs"],
   ["ELEGRP Smart Mini Plug","ELEGRP","Plugs"],
   ["ELEKTRA Smart Module MCS MWB+1 (053058001)","ELEKTRA Industrial China Co., Ltd.","Lighting"],
@@ -1579,6 +1580,7 @@ export const CATALOG = [
   ["Harbor Breeze Uascent Fan Parent (0x168A0x1903)","Harbor Breeze","Fans"],
   ["HEIMAN Matter device (certificate CSA265WQMAT57066)","HEIMAN","Other"],
   ["HEIMAN Matter device (certificate CSA265WRMAT57067)","HEIMAN","Other"],
+  ["HEIMAN Matter device (certificate CSA2662HMAT57273)","HEIMAN","Other"],
   ["HEIMAN PREFIRA SMART","HEIMAN","Sensors"],
   ["HEIMAN S1-M Smart Smoke Sensor","HEIMAN","Sensors"],
   ["HEIMAN S1-TM Smart Smoke Sensor with Temperature & Humidity","HEIMAN","Sensors"],
@@ -1777,6 +1779,7 @@ export const CATALOG = [
   ["Inovelli White VTM31-SN","Inovelli","Switches"],
   ["Insiida Electric Matter device (certificate CSA263YWMAT54552)","Insiida Electric","Other"],
   ["Insta Push Button Module (57010000)","Insta GmbH","Remotes & Buttons"],
+  ["Insta Universaldimmer LED (57016000)","Insta GmbH","Lighting"],
   ["Intecular InvisOutlet","Intecular","Plugs"],
   ["Intelligent Button Switch Panel with Fluorescent Night Indicator","","Switches"],
   ["Intelligent Touch Switch 118 Type Voice Control App Remote Control Switch Tempered Glass","","Switches"],
@@ -4187,6 +4190,7 @@ export const CATALOG = [
   ["Theta 2CH Smart Switch (SW-2CH-V01)","Theta Tech Pty Ltd","Switches"],
   ["Theta 3CH Smart Switch (SW-3CH-V01)","Theta Tech Pty Ltd","Switches"],
   ["Thinkstar Smart Bulb 4 Pack","Thinkstar","Lighting"],
+  ["ThirdReality Matter device (certificate CSA2662JMAT57275)","ThirdReality","Other"],
   ["ThirdReality Smart Bridge MZ1","ThirdReality","Hubs"],
   ["ThirdReality Smart Color Bulb ML1","ThirdReality","Lighting"],
   ["Thirdreality Smart Color Night Light","THIRDREALITY","Lighting"],
