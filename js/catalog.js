@@ -1,8 +1,8 @@
 // GENERATED slim snapshot of the MatterCatalog product list, for offline
 // model-name autocomplete. Regenerate with `node scripts/fetch-catalog.mjs`.
-// Source: https://mattercatalog.com/api/products.json · updated 2026-12-08 · 4988 products.
+// Source: https://mattercatalog.com/api/products.json · updated 2026-12-09 · 4999 products.
 // Each row is [title, brand, category]; images are intentionally excluded.
-export const CATALOG_UPDATED = "2026-12-08";
+export const CATALOG_UPDATED = "2026-12-09";
 export const CATALOG = [
   ["10A Wi-Fi Switch for Household Appliances","","Switches"],
   ["16a Eu Wireless Wifi Smart Home Plug Mini Socket","","Plugs"],
@@ -436,6 +436,14 @@ export const CATALOG = [
   ["ASR582x-HolaConWB01","ASR","Lighting"],
   ["Atios KNX Bridge","Atios AG","Hubs"],
   ["Atios SmartCore","Atios AG","Hubs"],
+  ["AUPU Matter device (certificate CSA2662KMAT57276)","AUPU Intelligent Technology Corporation Limited","Other"],
+  ["AUPU Matter device (certificate CSA2662LMAT57277)","AUPU Intelligent Technology Corporation Limited","Other"],
+  ["AUPU Matter device (certificate CSA2662MMAT57278)","AUPU Intelligent Technology Corporation Limited","Other"],
+  ["AUPU Matter device (certificate CSA2662NMAT57279)","AUPU Intelligent Technology Corporation Limited","Other"],
+  ["AUPU Matter device (certificate CSA2662OMAT57280)","AUPU Intelligent Technology Corporation Limited","Other"],
+  ["AUPU Matter device (certificate CSA2662PMAT57281)","AUPU Intelligent Technology Corporation Limited","Other"],
+  ["AUPU Matter device (certificate CSA2662QMAT57282)","AUPU Intelligent Technology Corporation Limited","Other"],
+  ["AUPU Matter device (certificate CSA2662RMAT57283)","AUPU Intelligent Technology Corporation Limited","Other"],
   ["Australian 10a Push Button Timing Smart Wall Switch Smart Home Wi-Fi Smart Light Switch","","Switches"],
   ["Avanca Hombli Smart Socket","Avanca","Plugs"],
   ["AvatarControls Smart","AvatarControls","Lighting"],
@@ -1356,6 +1364,8 @@ export const CATALOG = [
   ["Govee Matter 6-Inch Recessed Downlight 4-Pack","Govee","Lighting"],
   ["Govee Matter device (certificate CSA265VGMAT57020)","Govee","Other"],
   ["Govee Matter device (certificate CSA265VHMAT57021)","Govee","Other"],
+  ["Govee Matter device (certificate CSA2662TMAT57285)","Govee","Other"],
+  ["Govee Matter device (certificate CSA2662UMAT57286)","Govee","Other"],
   ["Govee Meteor shower Lights","Govee","Lighting"],
   ["Govee Mini Panel Lights","Govee","Lighting"],
   ["Govee Monitor Light Bar (H2800)","Govee","Lighting"],
@@ -3515,6 +3525,7 @@ export const CATALOG = [
   ["RAEX TQL25","Guangdong RAEX Intelligent Technology Co.,Ltd.","Blinds"],
   ["Rafael RT58X","Rafael","Lighting"],
   ["Rafael Smart wall switch","Rafael","Switches"],
+  ["Rafael window covering","Rafael","Blinds"],
   ["Rayrun Bridge with Matter","Rayrun Technology","Hubs"],
   ["Razer Aether Lamp","Razer","Lighting"],
   ["Razer Aether Light Bulb","Razer","Lighting"],
