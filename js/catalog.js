@@ -1,8 +1,8 @@
 // GENERATED slim snapshot of the MatterCatalog product list, for offline
 // model-name autocomplete. Regenerate with `node scripts/fetch-catalog.mjs`.
-// Source: https://mattercatalog.com/api/products.json · updated 2026-12-10 · 5131 products.
+// Source: https://mattercatalog.com/api/products.json · updated 2026-12-11 · 5132 products.
 // Each row is [title, brand, category]; images are intentionally excluded.
-export const CATALOG_UPDATED = "2026-12-10";
+export const CATALOG_UPDATED = "2026-12-11";
 export const CATALOG = [
   ["10A Wi-Fi Switch for Household Appliances","","Switches"],
   ["16a Eu Wireless Wifi Smart Home Plug Mini Socket","","Plugs"],
@@ -971,7 +971,7 @@ export const CATALOG = [
   ["EcoFlow PowerInsight Home Energy Manager","EcoFlow","Hubs"],
   ["EcoFlow Smart Plug (0x0001)","EcoFlow","Plugs"],
   ["Econet Controls Bulldog GateLock","Econet Controls","Locks"],
-  ["Econet Controls WIFI Relay Controller Board (0000000000000000000000000000001)","Econet Controls","Plugs"],
+  ["Econet Controls WIFI Relay Controller Board (0000000000000000000000000000001)","Econet Controls","Switches"],
   ["Ecosense EcoQube Apex (EA200)","Ecosense, Inc.","Sensors"],
   ["ECOVACS DEEBOT X2 OMNI Floor Cleaning Robot","Ecovacs","Robot Vacuums"],
   ["ECOVACS DEEBOT X8 ProPlus AI Floor Cleaning Robot","Ecovacs","Robot Vacuums"],
@@ -1233,7 +1233,7 @@ export const CATALOG = [
   ["EZVIZ Smart Door Lock (CS-DL02)","EZVIZ","Locks"],
   ["EZVIZ Smart Home Camera (CS-C6c-R106-8G8WFL)","EZVIZ","Other"],
   ["EZVIZ Smart Home Camera (CS-H8c-R220-1Q5WFL-MT)","EZVIZ","Other"],
-  ["EZVIZ Wi-Fi Relay","EZVIZ","Plugs"],
+  ["EZVIZ Wi-Fi Relay","EZVIZ","Switches"],
   ["EZVIZ WiFi Smart Plug","EZVIZ","Plugs"],
   ["Factory Custom Shades Blackout And Light Filtering Fabric Apple Homekit Motor","","Blinds"],
   ["FAMMIX Connect Hub (FM-GW02)","FAMMIX","Hubs"],
@@ -1676,6 +1676,7 @@ export const CATALOG = [
   ["HEIMAN Smart Water Leakage Sensor","HEIMAN","Sensors"],
   ["HEIMAN Thread Ceiling Presence Sensor (lot of 200)","HEIMAN","Sensors"],
   ["Hemos Smart Wi-Fi Plug (io-WiFi-PLUGEUIP44-M)","Hangzhou Hemos Lighting Company Limited","Plugs"],
+  ["HiDew S.r.l Matter device (certificate CSA2666NMAT57423)","HiDew S.r.l","Other"],
   ["Hinkley Fan Control for Aileron 60\" Smart Fan (CWMT906760, Matter over Thread)","Hinkley","Fans"],
   ["Hinkley Fan Control for Alba 56\" Smart Fan (CWMT906556, Matter over Thread)","Hinkley","Fans"],
   ["Hinkley Fan Control for Atticus 42\" Smart Fan (CWMT906242, Matter over Thread)","Hinkley","Fans"],
@@ -2350,7 +2351,7 @@ export const CATALOG = [
   ["Linkind Smart Ceiling Fan","Linkind","Fans"],
   ["Linkind Smart Ceiling Light","Linkind","Lighting"],
   ["Linkind Smart Christmas String Lights","Linkind","Lighting"],
-  ["Linkind Smart Dimmer Switch (LC09001246)","Linkind","Plugs"],
+  ["Linkind Smart Dimmer Switch (LC09001246)","Linkind","Switches"],
   ["Linkind Smart Downlight","Linkind","Lighting"],
   ["Linkind Smart Edison Bulb ST19 (4-Pack)","Linkind","Lighting"],
   ["Linkind Smart Filament Bulb","Linkind","Lighting"],
@@ -2526,7 +2527,7 @@ export const CATALOG = [
   ["Longan.link Magical.Homes Color Light Series","Longan.link","Lighting"],
   ["Longan.link Magical.Homes Color Temperature Light","Longan.link","Lighting"],
   ["Longan.link Magical.Homes Max Bridge","Longan.link","Hubs"],
-  ["Longan.link Magical.Homes Orbit Series Switch Panel","Longan.link","Plugs"],
+  ["Longan.link Magical.Homes Orbit Series Switch Panel","Longan.link","Switches"],
   ["Longan.link Magical.Homes Plug-in Window Cover","Longan.link","Blinds"],
   ["Longan.link Magical.Homes Window Cover","Longan.link","Blinds"],
   ["Longstar Matter device (certificate CSA2662YMAT57290)","Xiamen Longstar Lighting Co., Ltd.","Other"],
@@ -4183,7 +4184,7 @@ export const CATALOG = [
   ["Sonoff Smart Wall Switch with Physical Button M5-120W White","SONOFF","Switches"],
   ["Sonoff Smart Wall Switch with Physical Button M5-86W White","SONOFF","Switches"],
   ["SONOFF SmartGarageDoorController","SONOFF","Other"],
-  ["SONOFF SwitchMan Smart Wall Switch (00000000000000000000000000000001)","SONOFF","Plugs"],
+  ["SONOFF SwitchMan Smart Wall Switch (00000000000000000000000000000001)","SONOFF","Switches"],
   ["SONOFF TX Gen2 Smart Wall Touch Switch, 3-Channel (T6-3C-120M)","SONOFF","Switches"],
   ["SONOFF Wi-Fi Smart Plug (00000000000000000000000000000001)","SONOFF","Plugs"],
   ["SONOFF Wi-Fi Smart Switch, Large Touch Surface (Matter)","SONOFF","Switches"],
@@ -5018,7 +5019,7 @@ export const CATALOG = [
   ["Yeelight Smart LED Strip Lights","Yeelight","Lighting"],
   ["Yeelight Smart Switch","Yeelight","Remotes & Buttons"],
   ["YKK AP Smart Home Hub(Door) (BS-MJC-D02)","YKK AP Inc.","Locks"],
-  ["YKK AP Smart Home Hub(Window/Shutter) (BS-MJC-W02/BS-MJC-S02)","YKK AP Inc.","Plugs"],
+  ["YKK AP Smart Home Hub(Window/Shutter) (BS-MJC-W02/BS-MJC-S02)","YKK AP Inc.","Hubs"],
   ["Yooksmart Smart WindowCovering Series","Yooksmart","Blinds"],
   ["Yoolax Motorized Matter Roller Shades","Yoolax","Blinds"],
   ["Yoolax Motorized Zebra Blinds with Motor","Yoolax","Blinds"],
