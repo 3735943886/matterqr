@@ -1,8 +1,8 @@
 // GENERATED slim snapshot of the MatterCatalog product list, for offline
 // model-name autocomplete. Regenerate with `node scripts/fetch-catalog.mjs`.
-// Source: https://mattercatalog.com/api/products.json · updated 2026-12-11 · 5132 products.
+// Source: https://mattercatalog.com/api/products.json · updated 2026-12-12 · 5156 products.
 // Each row is [title, brand, category]; images are intentionally excluded.
-export const CATALOG_UPDATED = "2026-12-11";
+export const CATALOG_UPDATED = "2026-12-12";
 export const CATALOG = [
   ["10A Wi-Fi Switch for Household Appliances","","Switches"],
   ["16a Eu Wireless Wifi Smart Home Plug Mini Socket","","Plugs"],
@@ -1432,6 +1432,13 @@ export const CATALOG = [
   ["Govee Matter device (certificate CSA265VHMAT57021)","Govee","Other"],
   ["Govee Matter device (certificate CSA2662TMAT57285)","Govee","Other"],
   ["Govee Matter device (certificate CSA2662UMAT57286)","Govee","Other"],
+  ["Govee Matter device (certificate CSA26676MAT57442)","Govee","Other"],
+  ["Govee Matter device (certificate CSA26677MAT57443)","Govee","Other"],
+  ["Govee Matter device (certificate CSA26678MAT57444)","Govee","Other"],
+  ["Govee Matter device (certificate CSA26679MAT57445)","Govee","Other"],
+  ["Govee Matter device (certificate CSA2667AMAT57446)","Govee","Other"],
+  ["Govee Matter device (certificate CSA2667BMAT57447)","Govee","Other"],
+  ["Govee Matter device (certificate CSA2667CMAT57448)","Govee","Other"],
   ["Govee Meteor shower Lights","Govee","Lighting"],
   ["Govee Mini Panel Lights","Govee","Lighting"],
   ["Govee Monitor Light Bar (H2800)","Govee","Lighting"],
@@ -1906,6 +1913,7 @@ export const CATALOG = [
   ["ITIUS Lights","ITIUS","Lighting"],
   ["j5create JSPAC4430 Matter Smart Plug Power Strip","j5create","Plugs"],
   ["Jasco Matter device (certificate CSA2661YMAT57254)","Jasco Products Company LLC","Other"],
+  ["Jasco Matter device (certificate CSA26672MAT57438)","Jasco Products Company LLC","Other"],
   ["Jasco ProSeries 1-Outlet Tether Plug-In (81910)","Jasco Products Company LLC","Plugs"],
   ["JascoPro CCT Candelabra Bulb","Jasco","Lighting"],
   ["JascoPro RGBWW B10 Bulb","Enbrighten","Lighting"],
@@ -2533,6 +2541,8 @@ export const CATALOG = [
   ["Longstar Matter device (certificate CSA2662YMAT57290)","Xiamen Longstar Lighting Co., Ltd.","Other"],
   ["Longstar Matter device (certificate CSA2662ZMAT57291)","Xiamen Longstar Lighting Co., Ltd.","Other"],
   ["Longstar Matter device (certificate CSA26630MAT57292)","Xiamen Longstar Lighting Co., Ltd.","Other"],
+  ["Longstar Matter device (certificate CSA26674MAT57440)","Xiamen Longstar Lighting Co., Ltd.","Other"],
+  ["Longstar Matter device (certificate CSA26675MAT57441)","Xiamen Longstar Lighting Co., Ltd.","Other"],
   ["Lorex Network Video Recorder","Lorex","Other"],
   ["Louver-Lite Matter device (certificate CSA26620MAT57256)","Louver-Lite Limited","Other"],
   ["Lowe's 1’x4’ Smart Panel- Full color (Ox16640x0300)","Lowe's","Lighting"],
@@ -4466,6 +4476,20 @@ export const CATALOG = [
   ["Tuya Matter device (certificate CSA2665PMAT57389)","Tuya","Other"],
   ["Tuya Matter device (certificate CSA2665QMAT57390)","Tuya","Other"],
   ["Tuya Matter device (certificate CSA2665RMAT57391)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2666OMAT57424)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2666PMAT57425)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2666QMAT57426)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2666RMAT57427)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2666SMAT57428)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2666TMAT57429)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2666UMAT57430)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2666VMAT57431)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2666WMAT57432)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2666XMAT57433)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2666YMAT57434)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA2666ZMAT57435)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA26670MAT57436)","Tuya","Other"],
+  ["Tuya Matter device (certificate CSA26671MAT57437)","Tuya","Other"],
   ["Tuya Matter Temperature and Humidity Sensor","Tuya","Sensors"],
   ["Tuya Matter Wi-Fi Smart Thermostat for Floor Heating and Boiler Control","Tuya","Thermostats"],
   ["Tuya matter_thread_5wayslight","Tuya","Lighting"],
