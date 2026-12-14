@@ -2,7 +2,7 @@
 // GENERATED bundled snapshot of the CSA Distributed Compliance Ledger vendor
 // registry (https://on.dcl.csa-iot.org/dcl/vendorinfo/vendors), so lookups work fully offline.
 // Regenerate with `node scripts/fetch-vendors.mjs`.
-// 2026-12-07 · 913 vendors.
+// 2026-12-14 · 915 vendors.
 const VENDORS = {
   1: "Panasonic",
   2: "Sony",
@@ -914,6 +914,8 @@ const VENDORS = {
   5905: "Hangzhou MVAVA Technology Co., Ltd.",
   5906: "SUMI Technology Co., Ltd.",
   5907: "Schuss Home Electronic GmbH",
+  5908: "Eforthink Technology Co., Ltd.",
+  5909: "Daniel Benson",
   6548: "Gewiss S.p.A.",
   10132: "Climax Technology Co., Ltd.",
   24582: "Google LLC",
