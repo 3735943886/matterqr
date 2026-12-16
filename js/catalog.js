@@ -1,8 +1,8 @@
 // GENERATED slim snapshot of the MatterCatalog product list, for offline
 // model-name autocomplete. Regenerate with `node scripts/fetch-catalog.mjs`.
-// Source: https://mattercatalog.com/api/products.json · updated 2026-12-15 · 5158 products.
+// Source: https://mattercatalog.com/api/products.json · updated 2026-12-16 · 5168 products.
 // Each row is [title, brand, category]; images are intentionally excluded.
-export const CATALOG_UPDATED = "2026-12-15";
+export const CATALOG_UPDATED = "2026-12-16";
 export const CATALOG = [
   ["10A Wi-Fi Switch for Household Appliances","","Switches"],
   ["16a Eu Wireless Wifi Smart Home Plug Mini Socket","","Plugs"],
@@ -2025,6 +2025,7 @@ export const CATALOG = [
   ["Ledvance Matter Classic B P RGBW (AC52858)","LEDVANCE","Lighting"],
   ["LEDVANCE Matter device (certificate CSA2662WMAT57288)","LEDVANCE","Other"],
   ["LEDVANCE Matter device (certificate CSA2662XMAT57289)","LEDVANCE","Other"],
+  ["LEDVANCE Matter device (certificate CSA2667OMAT57460)","LEDVANCE","Other"],
   ["Ledvance Matter Filament RGBW","LEDVANCE","Lighting"],
   ["LEDVANCE OSRAM CLASSIC A 60W","LEDVANCE","Lighting"],
   ["LEDVANCE OSRAM Matter Classic A 100W RGBW E27 Bulb","LEDVANCE","Lighting"],
@@ -2125,6 +2126,7 @@ export const CATALOG = [
   ["LEDVANCE SMART+ WiFi Plug UK","LEDVANCE","Plugs"],
   ["LEDVANCE SMART+ WiFi Wall Switch 1G","LEDVANCE","Switches"],
   ["LEDVANCE SMART+ WiFi Wall Switch 2G","LEDVANCE","Switches"],
+  ["LEDVANCE SMT MOW PLUG EU 16A WH (AD19888)","LEDVANCE","Plugs"],
   ["LEDVANCE SYLVANIA SMART+ 11″ Flush Mount","LEDVANCE","Other"],
   ["LEDVANCE SYLVANIA SMART+ 4\" Downlight (75965)","LEDVANCE","Lighting"],
   ["LEDVANCE SYLVANIA SMART+ 6″ Downlight","LEDVANCE","Other"],
@@ -2961,6 +2963,14 @@ export const CATALOG = [
   ["Morelinks Color Temperature Light D1MLD12","Morelinks","Lighting"],
   ["Morelinks Color Temperature Light D1MLD13","Morelinks","Lighting"],
   ["Morelinks CT light (MTTD1MLD01)","Morelinks","Lighting"],
+  ["Morelinks Matter device (certificate CSA2667FMAT57451)","Morelinks","Other"],
+  ["Morelinks Matter device (certificate CSA2667GMAT57452)","Morelinks","Other"],
+  ["Morelinks Matter device (certificate CSA2667HMAT57453)","Morelinks","Other"],
+  ["Morelinks Matter device (certificate CSA2667IMAT57454)","Morelinks","Other"],
+  ["Morelinks Matter device (certificate CSA2667JMAT57455)","Morelinks","Other"],
+  ["Morelinks Matter device (certificate CSA2667KMAT57456)","Morelinks","Other"],
+  ["Morelinks Matter device (certificate CSA2667LMAT57457)","Morelinks","Other"],
+  ["Morelinks Matter device (certificate CSA2667MMAT57458)","Morelinks","Other"],
   ["Morelinks Occupancy Sensor","Morelinks","Sensors"],
   ["Morelinks Smart Switch","Morelinks","Remotes & Buttons"],
   ["Morelinks Smart Switch C1MLC02","Morelinks","Other"],
