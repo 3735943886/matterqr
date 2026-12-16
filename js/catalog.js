@@ -1,8 +1,8 @@
 // GENERATED slim snapshot of the MatterCatalog product list, for offline
 // model-name autocomplete. Regenerate with `node scripts/fetch-catalog.mjs`.
-// Source: https://mattercatalog.com/api/products.json · updated 2026-12-12 · 5156 products.
+// Source: https://mattercatalog.com/api/products.json · updated 2026-12-15 · 5158 products.
 // Each row is [title, brand, category]; images are intentionally excluded.
-export const CATALOG_UPDATED = "2026-12-12";
+export const CATALOG_UPDATED = "2026-12-15";
 export const CATALOG = [
   ["10A Wi-Fi Switch for Household Appliances","","Switches"],
   ["16a Eu Wireless Wifi Smart Home Plug Mini Socket","","Plugs"],
@@ -939,6 +939,7 @@ export const CATALOG = [
   ["Ductech DUC Cozy","Ductech","Thermostats"],
   ["Ductech DUC Sensor","Ductech","Sensors"],
   ["Ductech DUC Wire","Ductech","Lighting"],
+  ["Ductech smart switch","Ductech","Lighting"],
   ["Dyson Find+Follow Purifier Cool PC3","Dyson","Air Purifiers"],
   ["Dyson HushJet Cool Pure Formaldehyde","Dyson","Air Purifiers"],
   ["Dyson HushJet Cool Pure Ioniser+UV","Dyson","Air Purifiers"],
@@ -1785,6 +1786,7 @@ export const CATALOG = [
   ["HooRii TempHumi Sensor","HooRii","Sensors"],
   ["HooRii Window Covering","HooRii","Blinds"],
   ["HooRii Window Covering 002","HooRii","Blinds"],
+  ["HOPERF Matter device (certificate CSA265WDMAT57053)","HOPERF","Other"],
   ["HR-M06","Huarui","Locks"],
   ["Huacheng Network Smart Gateway","Huacheng Network","Hubs"],
   ["Huacheng Network Smart Light Bulb (1.0.03.21.10028)","Huacheng Network","Lighting"],
