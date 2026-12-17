@@ -1,8 +1,8 @@
 // GENERATED slim snapshot of the MatterCatalog product list, for offline
 // model-name autocomplete. Regenerate with `node scripts/fetch-catalog.mjs`.
-// Source: https://mattercatalog.com/api/products.json · updated 2026-12-16 · 5168 products.
+// Source: https://mattercatalog.com/api/products.json · updated 2026-12-17 · 5169 products.
 // Each row is [title, brand, category]; images are intentionally excluded.
-export const CATALOG_UPDATED = "2026-12-16";
+export const CATALOG_UPDATED = "2026-12-17";
 export const CATALOG = [
   ["10A Wi-Fi Switch for Household Appliances","","Switches"],
   ["16a Eu Wireless Wifi Smart Home Plug Mini Socket","","Plugs"],
@@ -4222,6 +4222,7 @@ export const CATALOG = [
   ["STMicroelectronics STM32WBA65I-DK1","STMicroelectronics SAS","Other"],
   ["SUFN M-Bridge","SUFN","Hubs"],
   ["Sukces YOODA Smart","Sukces","Hubs"],
+  ["SUMI Matter device (certificate CSA2667PMAT57461)","SUMI Technology Co., Ltd.","Other"],
   ["Sunfree Smart Blinds (0x0001)","Sunfree","Blinds"],
   ["Sunfree Smart Motor-Dual","Sunfree","Blinds"],
   ["Sunfree Smart Motor-Single","Sunfree","Blinds"],
