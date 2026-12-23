@@ -764,7 +764,7 @@ export const CATALOG = [
   ["Dexatek HITACHI AirHome (SA-7903)","Dexatek","Thermostats"],
   ["Dexatek Multifunction Meter (SA-7599)","Dexatek","Plugs"],
   ["Dexatek SIGMACASA Smart Switch","Dexatek","Sensors"],
-  ["Dexatek Smart Dry Contact (SA-7585)","Dexatek","Plugs"],
+  ["Dexatek Smart Dry Contact (SA-7585)","Dexatek","Switches"],
   ["Dexatek Smart Switch 1CH (SA-7578)","Dexatek","Plugs"],
   ["Dexatek Smart Switch 2CH (SA-7577)","Dexatek","Plugs"],
   ["Deyi Motor WM25C/M 12V Thread Smart Tubular Motor, 38mm Roller Tube","Deyi","Blinds"],
