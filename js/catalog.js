@@ -1,8 +1,8 @@
 // GENERATED slim snapshot of the MatterCatalog product list, for offline
 // model-name autocomplete. Regenerate with `node scripts/fetch-catalog.mjs`.
-// Source: https://mattercatalog.com/api/products.json · updated 2026-12-21 · 5172 products.
+// Source: https://mattercatalog.com/api/products.json · updated 2026-12-23 · 5173 products.
 // Each row is [title, brand, category]; images are intentionally excluded.
-export const CATALOG_UPDATED = "2026-12-21";
+export const CATALOG_UPDATED = "2026-12-23";
 export const CATALOG = [
   ["10A Wi-Fi Switch for Household Appliances","","Switches"],
   ["16a Eu Wireless Wifi Smart Home Plug Mini Socket","","Plugs"],
@@ -119,6 +119,7 @@ export const CATALOG = [
   ["Amazon Basics Smart Indoor Plug – Single outlet","Amazon","Plugs"],
   ["Amazon Basics Smart Plug","Amazon Basics","Plugs"],
   ["Amazon Basics Smart Switch","Amazon Basics","Lighting"],
+  ["Amazon Echo Dot Max","Amazon","Hubs"],
   ["Amazon Echo Hub","Amazon","Hubs"],
   ["Amazon Echo Show 8 (2025 release)","Amazon","Hubs"],
   ["Amazon Lab126 Smart A19/E26 Bulb, Color Changing","Amazon","Lighting"],
@@ -5074,11 +5075,11 @@ export const CATALOG = [
   ["Zemismart bulb (ZML2)","Zemismart","Lighting"],
   ["Zemismart Curtain Switch","Zemismart","Blinds"],
   ["Zemismart downlight","Zemismart","Lighting"],
-  ["Zemismart Hub","Zemismart","Hubs"],
   ["Zemismart iFi Smart Switch (ZM806-4)","Zemismart","Lighting"],
   ["Zemismart IR Thermostat","Zemismart","Thermostats"],
   ["Zemismart IR Thermostat (ZMSIR02)","Zemismart","Thermostats"],
   ["Zemismart Led Filament Bulbs - Smart, Dimmable, And Vintage","Zemismart","Lighting"],
+  ["Zemismart M1 Pro Hub","Zemismart","Hubs"],
   ["Zemismart M1 Smart Home Hub, Zigbee 3.0 + Thread, White","Zemismart","Hubs"],
   ["Zemismart M6 Zigbee Hub with External Antenna","Zemismart","Hubs"],
   ["Zemismart Matter over Wi-Fi Smart Switch US","Zemismart","Switches"],
@@ -5089,6 +5090,7 @@ export const CATALOG = [
   ["Zemismart Micro Intelligent Knob Switch Wireless Dimmer Rotary Control Wi-Fi Downlight","Zemismart","Switches"],
   ["Zemismart Motion Detector","Zemismart","Sensors"],
   ["Zemismart MT01 Slide Curtain","Zemismart","Blinds"],
+  ["Zemismart MT82 Curtain Motor","Zemismart","Blinds"],
   ["Zemismart MTL3 Thread LED Strip Driver","Zemismart","Lighting"],
   ["Zemismart Over Thread Built-in Battery Blind Driver Retrofit Roller Shade","Zemismart","Blinds"],
   ["Zemismart Over Wifi 2n Roller Shade Motor For 37-1.5 In Tube","Zemismart","Blinds"],
@@ -5099,7 +5101,6 @@ export const CATALOG = [
   ["Zemismart Roller Shade Driver","Zemismart","Blinds"],
   ["Zemismart Roller Shade Motor","Zemismart","Blinds"],
   ["Zemismart Smart Curtain","Zemismart","Blinds"],
-  ["Zemismart Smart Curtain (CSA certified)","Zemismart","Blinds"],
   ["Zemismart Smart Curtain Track (ZM02)","Zemismart","Blinds"],
   ["Zemismart Smart Roller Motor","Zemismart","Blinds"],
   ["Zemismart Smart Switch (MT808)","Zemismart","Switches"],
