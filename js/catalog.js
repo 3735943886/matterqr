@@ -1,8 +1,8 @@
 // GENERATED slim snapshot of the MatterCatalog product list, for offline
 // model-name autocomplete. Regenerate with `node scripts/fetch-catalog.mjs`.
-// Source: https://mattercatalog.com/api/products.json · updated 2026-12-19 · 5170 products.
+// Source: https://mattercatalog.com/api/products.json · updated 2026-12-21 · 5172 products.
 // Each row is [title, brand, category]; images are intentionally excluded.
-export const CATALOG_UPDATED = "2026-12-19";
+export const CATALOG_UPDATED = "2026-12-21";
 export const CATALOG = [
   ["10A Wi-Fi Switch for Household Appliances","","Switches"],
   ["16a Eu Wireless Wifi Smart Home Plug Mini Socket","","Plugs"],
@@ -1044,7 +1044,7 @@ export const CATALOG = [
   ["Energetic Smart Flush Mount","Energetic","Lighting"],
   ["Energetic Smart LED Light Bulb","Energetic","Lighting"],
   ["Energy Monitoring Most Secure Smart Plug Sailsco Matter Smart Plug with Energy Monitoring, Works with Smart","","Plugs"],
-  ["Enlight Smart Fan","Enlight International Ltd.","Fans"],
+  ["Enlight Matter Control Unit for Fans EL015/EL029 (ELSCUMTR1)","Enlight International Ltd.","Fans"],
   ["EPSON Projector EF-200","EPSON","TVs"],
   ["EPSON Projector EF-300","EPSON","TVs"],
   ["EPSON Projector EH-LS5000","EPSON","TVs"],
@@ -2520,6 +2520,7 @@ export const CATALOG = [
   ["Lockin Veno Plus Palm Vein Recognition Video Smart Lock","LOCKIN","Locks"],
   ["Lockin Veno Pro Palm Vein Video Smart Lock","Lockin","Locks"],
   ["Lockin Veno Solar Face Smart Lock","Lockin","Locks"],
+  ["Lockin Veno Solar Finger Smart Lock","Lockin","Locks"],
   ["Lockin Veno Solar Palm Smart Lock","Lockin","Locks"],
   ["Lockly Matter device (certificate CSA2651WMAT55956)","Lockly","Other"],
   ["Lockly PGD638","Lockly","Locks"],
@@ -3412,6 +3413,7 @@ export const CATALOG = [
   ["Philips GU10 Warm White","Signify","Lighting"],
   ["Philips Hero","Signify","Lighting"],
   ["Philips Hue Bridge","Philips","Hubs"],
+  ["Philips Hue Bridge Pro","Philips","Hubs"],
   ["Philips Hue Essential White and Color Ambiance A19 E26 Smart Bulb (800 lm)","Philips Hue","Lighting"],
   ["Philips Hue Essential White and Color Ambiance BR30 E26 Smart Bulb (650 lm)","Philips Hue","Lighting"],
   ["Philips Hue Light","Philips Hue","Lighting"],
@@ -4210,7 +4212,7 @@ export const CATALOG = [
   ["SONOFF SwitchMan Smart Wall Switch (00000000000000000000000000000001)","SONOFF","Switches"],
   ["SONOFF TX Gen2 Smart Wall Touch Switch, 3-Channel (T6-3C-120M)","SONOFF","Switches"],
   ["SONOFF Wi-Fi Smart Plug (00000000000000000000000000000001)","SONOFF","Plugs"],
-  ["SONOFF Wi-Fi Smart Switch, Large Touch Surface (Matter)","SONOFF","Switches"],
+  ["SONOFF Wi-Fi Switch, Large Touch Surface","SONOFF","Switches"],
   ["SONOFF ZBBridge-U Zigbee Bridge Ultra (Zigbee to Matter Bridge)","SONOFF","Hubs"],
   ["SONOFF ZBBridge-U Zigbee Bridge Ultra Matter Gateway","SONOFF","Hubs"],
   ["Square D X Series 15A Smart Wi-Fi Duplex Outlet (SQR441U1LAWM)","Square D","Plugs"],
