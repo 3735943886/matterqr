@@ -1,8 +1,8 @@
 // GENERATED slim snapshot of the MatterCatalog product list, for offline
 // model-name autocomplete. Regenerate with `node scripts/fetch-catalog.mjs`.
-// Source: https://mattercatalog.com/api/products.json · updated 2026-12-25 · 5186 products.
+// Source: https://mattercatalog.com/api/products.json · updated 2026-12-26 · 5187 products.
 // Each row is [title, brand, category]; images are intentionally excluded.
-export const CATALOG_UPDATED = "2026-12-25";
+export const CATALOG_UPDATED = "2026-12-26";
 export const CATALOG = [
   ["10A Wi-Fi Switch for Household Appliances","","Switches"],
   ["16a Eu Wireless Wifi Smart Home Plug Mini Socket","","Plugs"],
@@ -582,6 +582,7 @@ export const CATALOG = [
   ["Certified Outdoor Smart Plug Double Socket Smart Home Wi-Fi Outlet Timer","","Plugs"],
   ["Changhong Network CH Smart Plug","Changhong Network","Plugs"],
   ["Changhong Network Door Sensor","Changhong Network","Sensors"],
+  ["Cheil Electric Remote Smart Switch","Cheil Electric Co., Ltd.","Other"],
   ["Chuan Dian Intelligent drive power supply","Chuan Dian","Lighting"],
   ["CLIO Fine Light Switch","CLIO","Switches"],
   ["CLIO Smart Plug/Outlet Matter Plug","CLIO","Plugs"],
