@@ -2,7 +2,7 @@
 // GENERATED bundled snapshot of the CSA Distributed Compliance Ledger vendor
 // registry (https://on.dcl.csa-iot.org/dcl/vendorinfo/vendors), so lookups work fully offline.
 // Regenerate with `node scripts/fetch-vendors.mjs`.
-// 2026-12-21 · 921 vendors.
+// 2026-12-28 · 929 vendors.
 const VENDORS = {
   1: "Panasonic",
   2: "Sony",
@@ -704,7 +704,7 @@ const VENDORS = {
   5693: "JISIM",
   5694: "Zhejiang Hooeasy Technology Co., Ltd.",
   5695: "ADT",
-  5696: "Dianling",
+  5696: "DL",
   5697: "CIGOL Electronics",
   5698: "TWOPAGES",
   5699: "KINGFISHER",
@@ -922,6 +922,14 @@ const VENDORS = {
   5912: "NTT DOCOMO, INC.",
   5913: "Conol Inc.",
   5914: "LTF Technology LLC",
+  5915: "HANGZHOU MVAVA TECHNOLOGY CO.,LTD",
+  5916: "Guangdong Aluno Industry Co., Ltd.",
+  5917: "Weprotalk Technology (Hong Kong) Co., Limited",
+  5918: "Fuse Bluejay Limited",
+  5919: "Copeland LP",
+  5920: "Changyou Technology (ZheJiang) Co., Ltd.",
+  5921: "Haique (Shenzhen) Industrial Co., Ltd.",
+  5922: "1stshine Industrial Company Limited",
   6548: "Gewiss S.p.A.",
   10132: "Climax Technology Co., Ltd.",
   24582: "Google LLC",
