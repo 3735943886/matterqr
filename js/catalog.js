@@ -1,8 +1,8 @@
 // GENERATED slim snapshot of the MatterCatalog product list, for offline
 // model-name autocomplete. Regenerate with `node scripts/fetch-catalog.mjs`.
-// Source: https://mattercatalog.com/api/products.json · updated 2026-12-31 · 5236 products.
+// Source: https://mattercatalog.com/api/products.json · updated 2027-01-01 · 5239 products.
 // Each row is [title, brand, category]; images are intentionally excluded.
-export const CATALOG_UPDATED = "2026-12-31";
+export const CATALOG_UPDATED = "2027-01-01";
 export const CATALOG = [
   ["10A Wi-Fi Switch for Household Appliances","","Switches"],
   ["16a Eu Wireless Wifi Smart Home Plug Mini Socket","","Plugs"],
@@ -1639,6 +1639,7 @@ export const CATALOG = [
   ["HALO Dual Zone Canless 4","Signify","Lighting"],
   ["HALO Flood (ESF)","Signify","Lighting"],
   ["HALO Motion Flood (ESF)","Signify","Lighting"],
+  ["HALO RL 4 inch Smart Recessed LED Trim","HALO","Lighting"],
   ["HALO SlimEdge 4","Signify","Lighting"],
   ["HALO SlimEdge 6","Signify","Lighting"],
   ["Hama Smart Bulb","Hama","Lighting"],
@@ -3211,6 +3212,7 @@ export const CATALOG = [
   ["OREiN E27 Smart Bulb, Plastic, 240V","OREiN","Lighting"],
   ["Orein Light Stick T19","OREiN","Lighting"],
   ["OREiN Matter BR30 Smart Flood Bulb 4-Pack + A19 Bulb 4-Pack Bundle","OREiN","Lighting"],
+  ["OREiN Matter Smart Bulb A19 1100 lm","OREiN","Lighting"],
   ["OREiN Smart Bulb","OREiN","Lighting"],
   ["OREiN Smart Bulb BR30 Smart Bulbs","OREiN","Lighting"],
   ["OREiN Smart Bulb ST19 (58)","OREiN","Lighting"],
@@ -4488,6 +4490,7 @@ export const CATALOG = [
   ["Ttlock G6 Smart Gateway - Secure Your Home Efficiently","TTLock","Hubs"],
   ["TTLOCK G6 Smart Gateway Remote Control Unlock Bluetooth to WiFi Router for Home Security","TTLock","Hubs"],
   ["Tubular motor","RM","Blinds"],
+  ["TUO Smart Button (TSB3194)","TUO","Remotes & Buttons"],
   ["Tuya 1 Way Wifi And Smart Touch Us Light Switch","Tuya","Switches"],
   ["Tuya 16A Wi-Fi Smart Plug with 2 USB Ports, EU/US/AU/UK/BR","Tuya","Plugs"],
   ["Tuya 2 Outlets Wi-Fi Plug","Tuya","Plugs"],
