@@ -1,6 +1,6 @@
 // GENERATED slim snapshot of the MatterCatalog product list, for offline
 // model-name autocomplete. Regenerate with `node scripts/fetch-catalog.mjs`.
-// Source: https://mattercatalog.com/api/products.json · updated 2027-01-01 · 5239 products.
+// Source: https://mattercatalog.com/api/products.json · updated 2027-01-01 · 5246 products.
 // Each row is [title, brand, category]; images are intentionally excluded.
 export const CATALOG_UPDATED = "2027-01-01";
 export const CATALOG = [
@@ -586,6 +586,7 @@ export const CATALOG = [
   ["Certified Outdoor Smart Plug Double Socket Smart Home Wi-Fi Outlet Timer","","Plugs"],
   ["Changhong Network CH Smart Plug","Changhong Network","Plugs"],
   ["Changhong Network Door Sensor","Changhong Network","Sensors"],
+  ["Changhong Network Matter device (certificate CSA265W8MAT57048)","Changhong Network","Other"],
   ["Cheil Electric Remote Smart Switch","Cheil Electric Co., Ltd.","Other"],
   ["Chuan Dian Intelligent drive power supply","Chuan Dian","Lighting"],
   ["CLIO Fine Light Switch","CLIO","Switches"],
@@ -1453,6 +1454,7 @@ export const CATALOG = [
   ["Govee Matter 6-Inch Recessed Downlight 4-Pack","Govee","Lighting"],
   ["Govee Matter device (certificate CSA265VGMAT57020)","Govee","Other"],
   ["Govee Matter device (certificate CSA26677MAT57443)","Govee","Other"],
+  ["Govee Matter device (certificate CSA266C1MAT57617)","Govee","Other"],
   ["Govee Meteor shower Lights","Govee","Lighting"],
   ["Govee Mini Panel Lights","Govee","Lighting"],
   ["Govee Monitor Light Bar (H2800)","Govee","Lighting"],
@@ -1852,6 +1854,8 @@ export const CATALOG = [
   ["IKEA KAJPLATS LED bulb E14 806 lumen Matter","IKEA","Lighting"],
   ["IKEA KLIPPBOK water leak sensor","IKEA","Sensors"],
   ["IKEA LILJEBAGGE radiator thermostat (E2497)","IKEA","Thermostats"],
+  ["IKEA Matter device (certificate CSA261F3MAT51247)","IKEA of Sweden","Other"],
+  ["IKEA Matter device (certificate CSA261F4MAT51248)","IKEA of Sweden","Other"],
   ["IKEA MYGGBETT Door/Window Sensor","IKEA","Sensors"],
   ["IKEA MYGGSPRAY wrlss mtn sensor","IKEA of Sweden","Sensors"],
   ["IKEA of Sweden KAJPLATS E14 CWS globe 806lm","IKEA","Lighting"],
@@ -2000,6 +2004,7 @@ export const CATALOG = [
   ["JSW Pacific SecureMator Hub","JSW Pacific","Hubs"],
   ["JUNG Push-button battery-powered","Albrecht Jung GmbH & Co. KG","Remotes & Buttons"],
   ["JustPlus Universal Control (JP-GW-01)","JustPlus","Hubs"],
+  ["Kaadas Veise Smart lock","Kaadas","Locks"],
   ["Kaiser Nienhaus Smart-Matter-Box","Kaiser Nienhaus","Hubs"],
   ["Kasa EP40M Matter Smart Outdoor Plug","Kasa","Plugs"],
   ["Kasa KS205 Matter Smart Light Switch 3-Pack","Kasa","Switches"],
@@ -3078,6 +3083,7 @@ export const CATALOG = [
   ["Nanoleaf FANTAQI EXPO mini (SQFX04)","Nanoleaf","Lighting"],
   ["Nanoleaf GU10 Smart LED Bulb","Nanoleaf","Lighting"],
   ["Nanoleaf Indoor Lights","Nanoleaf","Lighting"],
+  ["Nanoleaf Matter device (certificate CSA265P9MAT56797)","Nanoleaf","Other"],
   ["Nanoleaf Outdoor Lights","Nanoleaf","Lighting"],
   ["Nanoleaf Secretlab ErgoArch Light Bar","Nanoleaf","Lighting"],
   ["Nanoleaf Smart Multicolor Ceiling Light","Nanoleaf","Lighting"],
@@ -4400,6 +4406,7 @@ export const CATALOG = [
   ["Theta 3CH Smart Switch (SW-3CH-V01)","Theta Tech Pty Ltd","Switches"],
   ["Thinkstar Smart Bulb 4 Pack","Thinkstar","Lighting"],
   ["ThirdReality Smart Bridge MZ1","ThirdReality","Hubs"],
+  ["ThirdReality Smart Color Bulb LW20 (3RRW0102M)","ThirdReality","Lighting"],
   ["ThirdReality Smart Color Bulb ML1","ThirdReality","Lighting"],
   ["ThirdReality Smart Color Bulb TML1 (3RCB01089T)","ThirdReality","Other"],
   ["Thirdreality Smart Color Night Light","THIRDREALITY","Lighting"],
